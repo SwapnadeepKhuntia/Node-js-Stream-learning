@@ -1,0 +1,43 @@
+public folder theke static file serve korbe.
+
+📌 Eta sob route er age run hoy (global middleware).
+
+2️⃣ app.get() – Route handle korar jonno
+
+👉 Purpose: Client jokhon GET request pathay, tokhon response dite use hoy.
+
+📌 Kothay use hoy?
+
+Home page load
+
+Data fetch kora
+
+API banano
+
+✅ Example:
+app.get('/', (req, res) => {
+  res.send("Hello World");
+});
+
+👉 Browser e http://localhost:3000/ dile ei route ta run korbe.
+
+3️⃣ app.listen() – Server start korar jonno
+
+👉 Purpose: Server kon port e run korbe seta bole dey.
+
+✅ Example:
+app.listen(3000, () => {
+  console.log("Server running on port 3000");
+});
+
+👉 Eta na thakle server start hobe na.
+
+🔥 Simple Flow (Easy Way)
+
+app.use() → Middleware set kora
+
+app.get() → Route define kora
+
+app.listen() → Server start kora
+
+Jodi chao ami ekta complete mini Express project structure baniye step by step bujhiye dite pari 😊
